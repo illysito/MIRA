@@ -300,29 +300,29 @@ function miraUI() {
   const viewedMenus_Second = [false, false, false]
   const areas_ThirdMenu = [
     {
-      name: 'pulled in',
+      name: 'artist',
       index: 0,
-      limits: { fromX: 40.2, toX: 58.5, fromY: 27.54, toY: 30.0 },
+      limits: { fromX: 45.0, toX: 54.76, fromY: 38.41, toY: 41.11 },
     },
     {
-      name: 'observing',
+      name: 'participant',
       index: 1,
-      limits: { fromX: 39.63, toX: 60.35, fromY: 37.57, toY: 40.3 },
+      limits: { fromX: 39.73, toX: 60.35, fromY: 47.98, toY: 50.71 },
     },
     {
-      name: 'unresolved',
+      name: 'business',
       index: 2,
-      limits: { fromX: 37.93, toX: 62.53, fromY: 47.75, toY: 50.33 },
+      limits: { fromX: 42.16, toX: 58.3, fromY: 57.44, toY: 60.17 },
     },
     {
-      name: 'distanced',
+      name: 'researcher',
       index: 2,
-      limits: { fromX: 32.28, toX: 68.0, fromY: 57.91, toY: 60.64 },
+      limits: { fromX: 39.73, toX: 60.35, fromY: 67.18, toY: 69.91 },
     },
     {
-      name: 'out',
+      name: 'observer',
       index: 2,
-      limits: { fromX: 42.0, toX: 58.3, fromY: 68.2, toY: 70.95 },
+      limits: { fromX: 42.16, toX: 58.3, fromY: 77.0, toY: 79.66 },
     },
   ]
   const areas_FourthMenu = [
@@ -383,7 +383,7 @@ function miraUI() {
       ) {
         console.log('CLICKED: SEED!')
         viewedMenus_First[1] = true
-        step = 10
+        step = 8
       }
     }
     // ORGANISM
@@ -397,7 +397,7 @@ function miraUI() {
       ) {
         console.log('CLICKED: ORGANISM!')
         viewedMenus_First[2] = true
-        step = 18
+        step = 17
       }
     }
     return step
@@ -444,7 +444,7 @@ function miraUI() {
       ) {
         console.log('CLICKED: STRATOSPHERE!')
         viewedMenus_Second[2] = true
-        step = 38
+        step = 34
       }
     }
     return step
@@ -463,7 +463,7 @@ function miraUI() {
         mouseY > canvasTopEdge + (canvasHeight * areas[0].limits.fromY) / 100 &&
         mouseY < canvasTopEdge + (canvasHeight * areas[0].limits.toY) / 100
       ) {
-        console.log('CLICKED: Pulled in!')
+        console.log('CLICKED: Artist!')
         dataStore.setAlignment('Pulled in')
         bounds = [
           0,
@@ -471,7 +471,7 @@ function miraUI() {
           1,
           1 - areas[0].limits.fromY / 100 + 0.01,
         ]
-        step = 51
+        step = 41
       }
     }
     // Observing
@@ -489,9 +489,9 @@ function miraUI() {
           1,
           1 - areas[1].limits.fromY / 100 + 0.01,
         ]
-        console.log('CLICKED: Observing!')
+        console.log('CLICKED: Participant!')
         dataStore.setAlignment('Observing')
-        step = 51
+        step = 41
       }
     }
     // Unresolved
@@ -509,9 +509,9 @@ function miraUI() {
           1,
           1 - areas[2].limits.fromY / 100 + 0.01,
         ]
-        console.log('CLICKED: Unresolved!')
+        console.log('CLICKED: Business!')
         dataStore.setAlignment('Unresolved')
-        step = 51
+        step = 41
       }
     }
     // Keeping distance
@@ -529,9 +529,9 @@ function miraUI() {
           1,
           1 - areas[3].limits.fromY / 100 + 0.01,
         ]
-        console.log('CLICKED: Keeping distance!')
+        console.log('CLICKED: Researcher!')
         dataStore.setAlignment('Keeping distance')
-        step = maxStep - 1
+        step = 41
       }
     }
     // Outside
@@ -549,8 +549,8 @@ function miraUI() {
           1,
           1 - areas[4].limits.fromY / 100 + 0.01,
         ]
-        console.log('CLICKED: Outside!')
-        step = maxStep - 1
+        console.log('CLICKED: Observer!')
+        step = 41
       }
     }
     UNIFORMS_TEXTURE.selectedBounds = bounds
@@ -571,9 +571,12 @@ function miraUI() {
       ) {
         console.log('CLICKED: t u r n !')
         if (!isMobile()) {
-          step = 53
+          step = 43
         } else {
-          window.open('https://illyalukianov.com', '_blank')
+          window.open(
+            'https://apps.apple.com/au/app/enter-t-u-r-n/id6820033553',
+            '_blank'
+          )
           step = maxStep - 1
         }
       }
@@ -750,7 +753,7 @@ function miraUI() {
         }
       })
       if (allTrue) {
-        nextStepIndex = 48 // STAGE 4 INITIAL BRIDGE
+        nextStepIndex = 39 // STAGE 4 INITIAL BRIDGE
       } else {
         nextStepIndex = 21 // STAGE 3 MENU
       }
