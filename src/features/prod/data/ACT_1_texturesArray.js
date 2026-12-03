@@ -18,7 +18,7 @@ const URLS_INIT = {
     'https://github.com/illysito/MIRA/blob/c1141462adbf52fd1cf14468684cce33bfc70078/textures/_other/InnerCircle%20BIG%20118%20-%203.jpg'
   ),
   line: githubToJsDelivr(
-    'https://github.com/illysito/MIRA/blob/9d5586905645b032ff5e90111bf2526d3937c6ea/textures/_other/pressAndHold.png'
+    'https://github.com/illysito/MIRA/blob/6ee61b21afa0338304b7ffe39b6721476146afc5/textures/_docs/_december%20fixes/_hold_fix.png'
   ),
 }
 
