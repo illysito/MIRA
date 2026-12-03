@@ -302,27 +302,27 @@ function miraUI() {
     {
       name: 'artist',
       index: 0,
-      limits: { fromX: 45.0, toX: 54.76, fromY: 38.41, toY: 41.11 },
+      limits: { fromX: 45.0, toX: 54.76, fromY: 29.34, toY: 32.0 },
     },
     {
       name: 'participant',
       index: 1,
-      limits: { fromX: 39.73, toX: 60.35, fromY: 47.98, toY: 50.71 },
+      limits: { fromX: 39.73, toX: 60.35, fromY: 38.9, toY: 41.6 },
     },
     {
       name: 'business',
       index: 2,
-      limits: { fromX: 42.16, toX: 58.3, fromY: 57.44, toY: 60.17 },
+      limits: { fromX: 42.16, toX: 58.3, fromY: 48.36, toY: 51.11 },
     },
     {
       name: 'researcher',
       index: 2,
-      limits: { fromX: 39.73, toX: 60.35, fromY: 67.18, toY: 69.91 },
+      limits: { fromX: 39.73, toX: 60.35, fromY: 58.11, toY: 60.84 },
     },
     {
       name: 'observer',
       index: 2,
-      limits: { fromX: 42.16, toX: 58.3, fromY: 77.0, toY: 79.66 },
+      limits: { fromX: 42.16, toX: 58.3, fromY: 67.85, toY: 70.58 },
     },
   ]
   const areas_FourthMenu = [
@@ -471,7 +471,7 @@ function miraUI() {
           1,
           1 - areas[0].limits.fromY / 100 + 0.01,
         ]
-        step = 41
+        step = 42
       }
     }
     // Observing
@@ -491,7 +491,7 @@ function miraUI() {
         ]
         console.log('CLICKED: Participant!')
         dataStore.setAlignment('Observing')
-        step = 41
+        step = 42
       }
     }
     // Unresolved
@@ -511,7 +511,7 @@ function miraUI() {
         ]
         console.log('CLICKED: Business!')
         dataStore.setAlignment('Unresolved')
-        step = 41
+        step = 42
       }
     }
     // Keeping distance
@@ -531,7 +531,7 @@ function miraUI() {
         ]
         console.log('CLICKED: Researcher!')
         dataStore.setAlignment('Keeping distance')
-        step = 41
+        step = 42
       }
     }
     // Outside
@@ -550,7 +550,7 @@ function miraUI() {
           1 - areas[4].limits.fromY / 100 + 0.01,
         ]
         console.log('CLICKED: Observer!')
-        step = 41
+        step = 42
       }
     }
     UNIFORMS_TEXTURE.selectedBounds = bounds
@@ -571,7 +571,7 @@ function miraUI() {
       ) {
         console.log('CLICKED: t u r n !')
         if (!isMobile()) {
-          step = 43
+          step = 44
         } else {
           window.open(
             'https://apps.apple.com/au/app/enter-t-u-r-n/id6820033553',

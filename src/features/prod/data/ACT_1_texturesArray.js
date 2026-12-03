@@ -234,10 +234,10 @@ const URLS = {
     'https://github.com/illysito/MIRA/blob/3adce1b8aa9ee5c7d107b1112f8e2695bfa74193/textures/_bridges/_bridge%203%20july/bridge_3_4.jpg'
   ),
   bridge_3_6: githubToJsDelivr(
-    'https://github.com/illysito/MIRA/blob/3adce1b8aa9ee5c7d107b1112f8e2695bfa74193/textures/_bridges/_bridge%203%20july/bridge_3_5.jpg'
+    'https://github.com/illysito/MIRA/blob/3b64d6b0849d4aa5e916669f5abfd62b2dc350ab/textures/_docs/_december%20fixes/_inquiry_fix.jpg'
   ),
   menu_3: githubToJsDelivr(
-    'https://github.com/illysito/MIRA/blob/25a9b318570355144d4e84baf6c654533677b0e5/textures/_docs/_december%20fixes/_lens_menu.jpg'
+    'https://github.com/illysito/MIRA/blob/3b64d6b0849d4aa5e916669f5abfd62b2dc350ab/textures/_docs/_december%20fixes/_lens_menu_2.jpg'
   ),
   // input_bridge_1: githubToJsDelivr(
   //   'https://github.com/illysito/MIRA/blob/395164fdb255b8bdf513003079a91c0ed0c42076/textures/_bridges/_input%20bridge%20july/_input_bridge_fixed_1.jpg'

@@ -495,22 +495,22 @@ const STEPS = [
     lineOpacity: lineOpacityLit,
     lineDuration: lineDuration,
   },
-  // {
-  //   type: 'normal',
-  //   bridgeIndex: 9,
-  //   id: 'step-40',
-  //   currentTexture: 'bridge_3_6',
-  //   fadeOutDuration: shaderFadeOutDur_1,
-  //   fadeInDuration: shaderFadeInDur_1,
-  //   voidDelay: shaderVoidDelay_1 * 0.82,
-  //   easeIn: 'power1.inOut',
-  //   easeOut: 'power1.inOut',
-  // },
+  {
+    type: 'normal',
+    bridgeIndex: 9,
+    id: 'step-40',
+    currentTexture: 'bridge_3_6',
+    fadeOutDuration: shaderFadeOutDur_1,
+    fadeInDuration: shaderFadeInDur_1,
+    voidDelay: shaderVoidDelay_1 * 0.82,
+    easeIn: 'power1.inOut',
+    easeOut: 'power1.inOut',
+  },
   // STAGE 4 ************************ // ALIGNMENT
   {
     type: 'menu',
     menuIndex: 3,
-    id: 'step-40',
+    id: 'step-41',
     currentTexture: 'menu_3',
     fadeOutDuration: menuFadeOutDur_1 * 1.4,
     fadeInDuration: menuFadeInDur_1 * 1.8,
@@ -527,7 +527,7 @@ const STEPS = [
   // VOID
   {
     type: 'bridge',
-    id: 'step-41',
+    id: 'step-42',
     currentTexture: 'none',
     fadeDuration: shaderFadeOutDur_1,
     voidDelay: bridgeVoidDelay_1 * 0.4,
@@ -545,7 +545,7 @@ const STEPS = [
   {
     type: 'menu',
     menuIndex: 4,
-    id: 'step-42',
+    id: 'step-43',
     currentTexture: 'menu_turn',
     fadeOutDuration: menuFadeOutDur_1,
     fadeInDuration: menuFadeInDur_1 * 1.8,
@@ -561,7 +561,7 @@ const STEPS = [
   },
   {
     type: 'normal',
-    id: 'step-43',
+    id: 'step-44',
     currentTexture: 'qr_iphone',
     fadeOutDuration: shaderFadeOutDur_1,
     fadeInDuration: shaderFadeInDur_1 * 1.4,
