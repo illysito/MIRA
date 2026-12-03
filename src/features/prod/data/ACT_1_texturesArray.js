@@ -99,7 +99,7 @@ const URLS = {
     'https://github.com/illysito/MIRA/blob/23873eca4035b0403bbb52cc95427b97a7ab8e2a/textures/_docs/_december%20fixes/_organism_fix_3.jpg'
   ),
   organism_6: githubToJsDelivr(
-    'https://github.com/illysito/MIRA/blob/23873eca4035b0403bbb52cc95427b97a7ab8e2a/textures/_docs/_december%20fixes/_organism_fix_4.jpg'
+    'https://github.com/illysito/MIRA/blob/fbf53fd30fdb88a3b80fb22ab0beba4613a01632/textures/_docs/_december%20fixes/_organism_fix_4_2.jpg'
   ),
   // bridge_2_1: githubToJsDelivr(
   //   'https://github.com/illysito/MIRA/blob/3adce1b8aa9ee5c7d107b1112f8e2695bfa74193/textures/_bridges/_bridge%202%20july/_bridge_2_1.jpg'
@@ -123,7 +123,7 @@ const URLS = {
     'https://github.com/illysito/MIRA/blob/23873eca4035b0403bbb52cc95427b97a7ab8e2a/textures/_docs/_december%20fixes/_habitat_fix_3.jpg'
   ),
   habitat_4: githubToJsDelivr(
-    'https://github.com/illysito/MIRA/blob/23873eca4035b0403bbb52cc95427b97a7ab8e2a/textures/_docs/_december%20fixes/_habitat_fix_4.jpg'
+    'https://github.com/illysito/MIRA/blob/06c95462ce53df415c28c7ba369d69e306de6eba/textures/_docs/_december%20fixes/_habitat_fix_4_2.jpg'
   ),
   habitat_5: githubToJsDelivr(
     'https://github.com/illysito/MIRA/blob/23873eca4035b0403bbb52cc95427b97a7ab8e2a/textures/_docs/_december%20fixes/_habitat_fix_5.jpg'
